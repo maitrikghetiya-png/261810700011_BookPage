@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PageNest | Sample Bookstore Page</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        footer {
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <header id="site-header">
+        <h1>PageNest</h1>
+        <p>Your imaginary corner for good books.</p>
+    </header>
+
+    <section>
+        <h2>About the Store</h2>
+
+        <p>
+            <strong>Free delivery on your 1<sup>st</sup> order!</strong>
+            <br>
+
+            A good book is <em>always</em> a good friend.
+            <br>
+
+            <i>पुस्तक ही सच्चा मित्र है</i>
+            <br>
+
+            <em>
+                This is a practice page and
+                <strong>does not sell real books</strong>.
+            </em>
+        </p>
+    </section>
+
+    <section>
+        <h2>Featured Books</h2>
+
+        <div class="book-card">
+            <h3>
+                <i class="fa-solid fa-book"></i>
+                The Little Coder
+            </h3>
+            <p>A beginner's guide to coding.</p>
+            <b>₹199</b>
+        </div>
+
+        <div class="book-card">
+            <h3>
+                <i class="fa-solid fa-book"></i>
+                Chemistry Made Easy
+            </h3>
+            <p>Learn H<sub>2</sub>SO<sub>4</sub> with ease.</p>
+            <b>₹249</b>
+        </div>
+
+        <div class="book-card">
+            <h3 style="color: blue;">
+                <i class="fa-solid fa-book"></i>
+                Maths Magic
+            </h3>
+            <p>Solve x<sup>3</sup> + y<sup>3</sup> with fun.</p>
+            <b>₹299</b>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+
+        <ul>
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+                books@example.com
+            </li>
+
+            <li>
+                <i class="fa-solid fa-phone"></i>
+                00000 00000
+            </li>
+
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                Shop No. 0
+            </li>
+        </ul>
+
+        <button>Browse Books</button>
+        <button>View Offers</button>
+    </section>
+
+   
+    <footer>
+        © PageNest — practice page by Maitrik Ghetiya.
+    </footer>
+
+</body>
+<!--
+Inline CSS has higher priority than the external CSS rule for the same property, so Maths Magic remains blue.
+The padding change disappeared after refreshing because DevTools live edits are temporary and are not saved in the original CSS file.
+-->
+</html>
